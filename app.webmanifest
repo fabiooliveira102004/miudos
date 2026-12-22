@@ -1,0 +1,10 @@
+{
+  "name": "Miúdos", "short_name": "Miúdos", "description": "O teu mês trocado por miúdos",
+  "lang": "pt-PT", "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#f4f4f2", "theme_color": "#f4f4f2",
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
