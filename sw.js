@@ -1,7 +1,7 @@
 // Autor: Fábio Daniel Araújo Oliveira
 // Guarda a app para abrir sem internet. Os movimentos não passam por aqui.
-const VERSAO = 'miudos-57395e6c11';
-const FICHEIROS = ["./","app.webmanifest","icone.svg","icone-180.png","assets/index-myksczT1.js","assets/index-C9wHVPTi.css","assets/schibsted-grotesk-latin-ext-wght-normal-hsMS0n0O.woff2","assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2"];
+const VERSAO = 'miudos-90a7adbf4f';
+const FICHEIROS = ["./","app.webmanifest","icone.svg","icone-180.png","assets/index-3gmQ6SBb.js","assets/index-B1gQz8gn.css","assets/schibsted-grotesk-latin-ext-wght-normal-hsMS0n0O.woff2","assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2"];
 async function guardar() {
   const c = await caches.open(VERSAO);
   await c.addAll(FICHEIROS.map((f) => new Request(f, { cache: 'reload' })));
